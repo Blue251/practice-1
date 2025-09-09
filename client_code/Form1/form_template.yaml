@@ -1,5 +1,47 @@
 components:
-- components: []
+- components:
+  - components:
+    - layout_properties: {grid_position: 'PAMZME,PAQVJU'}
+      name: label_1
+      properties: {role: headline, text: Feedback Form}
+      type: Label
+    - layout_properties: {grid_position: 'LYZHFK,LARKFD'}
+      name: label_2
+      properties: {text: 'Name:'}
+      type: Label
+    - layout_properties: {grid_position: 'LYZHFK,CYYJYL'}
+      name: name_box
+      properties: {text: ''}
+      type: TextBox
+    - layout_properties: {grid_position: 'GDSPXY,NELBZO'}
+      name: label_3
+      properties: {text: 'Email:'}
+      type: Label
+    - layout_properties: {grid_position: 'GDSPXY,LLABNL'}
+      name: email_box
+      properties: {}
+      type: TextBox
+    - layout_properties: {grid_position: 'FILGUS,NKLYOB'}
+      name: label_4
+      properties: {text: 'Feedback:'}
+      type: Label
+    - event_bindings: {change: feedback_box_change}
+      layout_properties: {grid_position: 'JXOUGY,BXKSJY'}
+      name: feedback_box
+      properties: {}
+      type: TextArea
+    layout_properties: {grid_position: 'AGDMBI,CWJHEL'}
+    name: outlined_card_1
+    properties: {role: outlined-card}
+    type: ColumnPanel
+  - data_bindings: []
+    event_bindings: {click: submit_button_click}
+    layout_properties: {grid_position: 'CGZSWU,ILBSYO'}
+    name: submit_button
+    properties:
+      role: [elevated-button, outlined-button]
+      text: SUBMIT
+    type: Button
   layout_properties: {slot: default}
   name: content_panel
   properties: {col_widths: '{}'}

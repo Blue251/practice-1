@@ -1,12 +1,33 @@
 allow_embedding: false
+db_schema:
+  feedback:
+    client: none
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      name: name
+      type: string
+    - admin_ui: {order: 1, width: 200}
+      name: email
+      type: string
+    - admin_ui: {order: 2, width: 200}
+      name: feedback
+      type: string
+    - admin_ui: {order: 3, width: 200}
+      name: created
+      type: datetime
+    server: full
+    title: feedback
 dependencies: []
-name: M3 App 1
-package_name: M3_App_1
+name: Practice 1
+package_name: Practice_1
 renamed: true
 runtime_options:
   client_version: '3'
   server_spec: {base: python310-minimal}
   server_version: python3-sandbox
   version: 2
-services: []
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
 startup_form: Form1
